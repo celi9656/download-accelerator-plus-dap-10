@@ -62,3 +62,4 @@ Set a dedicated download folder and turn on automatic resume before your first b
 Download Accelerator Plus and DAP are trademarks of their respective owner. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Behavior can differ between releases, so check the version notes for your build.
 
 <!-- m:7828dc86f9 -->
+
